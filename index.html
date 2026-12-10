@@ -747,18 +747,7 @@ if(total && timelineRoot){
     slide.className = 'tl-slide' + (i === 0 ? ' is-active' : '');
     slide.setAttribute('aria-label', (i + 1) + ' of ' + total + (item.year ? ', ' + item.year : '') + (item.title ? ', ' + item.title : ''));
     if(i !== 0){ slide.inert = true; slide.setAttribute('aria-hidden', 'true'); }
-    if(item.image){
-      slide.classList.add('has-photo');
-      const bg = document.createElement('div');
-      bg.className = 'tl-bg';
-      bg.setAttribute('aria-hidden', 'true');
-      const bgImg = document.createElement('img');
-      bgImg.src = item.image;
-      bgImg.alt = '';
-      if(item.width && item.height && item.height > item.width) bgImg.style.objectPosition = 'center 20%';
-      bg.appendChild(bgImg);
-      slide.appendChild(bg);
-    }
+    if(item.image) slide.classList.add('has-photo');
     const copy = document.createElement('div');
     copy.className = 'tl-copy';
     const count = document.createElement('p');
@@ -836,6 +825,24 @@ if(total && timelineRoot){
   };
   viewport.append(arrow(-1), arrow(1));
   timelineRoot.append(viewport, status);
+  const story = timelineRoot.closest('.story');
+  const storyBg = document.createElement('div');
+  storyBg.className = 'story-bg';
+  storyBg.hidden = true;
+  storyBg.setAttribute('aria-hidden', 'true');
+  const storyImg = document.createElement('img');
+  storyImg.alt = '';
+  storyBg.appendChild(storyImg);
+  story.prepend(storyBg);
+  function syncStoryPhoto(item){
+    const on = !!(item && item.image);
+    story.classList.toggle('has-photo', on);
+    storyBg.hidden = !on;
+    if(!on) return;
+    if(storyImg.getAttribute('src') !== item.image) storyImg.src = item.image;
+    storyImg.style.objectPosition = (item.width && item.height && item.height > item.width) ? 'center 20%' : 'center center';
+  }
+  syncStoryPhoto(timelineItems[0]);
   function showTimeline(next, focusSide){
     const incoming = (next % total + total) % total;
     if(incoming === timelineIndex) return;
@@ -852,6 +859,7 @@ if(total && timelineRoot){
       else slide.setAttribute('aria-hidden', 'true');
     });
     const item = timelineItems[timelineIndex];
+    syncStoryPhoto(item);
     status.textContent = [item.year, item.title, (timelineIndex + 1) + ' of ' + total].filter(Boolean).join('. ') + '.';
     if(focusSide){
       const btn = slides[timelineIndex].querySelector('.tl-side.' + focusSide);
