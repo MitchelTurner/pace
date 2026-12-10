@@ -37,8 +37,8 @@ window.PACE_TIMELINE = [
     year: "1960s",
     title: "Behind the counter",
     image: "images/photos/counter-staff.jpg",
-    width: 850,
-    height: 657,
+    width: 749,
+    height: 596,
     alt: "Three members of the Pace Jewelers staff standing behind the counter, with keepsake boxes and rings on the shelves",
     caption: "The staff at the counter"
   },
@@ -46,8 +46,8 @@ window.PACE_TIMELINE = [
     year: "1960s",
     title: "A ring on the counter",
     image: "images/photos/showing-rings.jpg",
-    width: 850,
-    height: 657,
+    width: 763,
+    height: 603,
     alt: "A jeweler showing rings to two customers at the Pace Jewelers counter",
     caption: "Showing a ring"
   },
