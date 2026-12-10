@@ -34,6 +34,24 @@ window.PACE_TIMELINE = [
     text: "The shop moved across Pendleton Street, about a block, to 1250, where it still stands."
   },
   {
+    year: "1960s",
+    title: "Behind the counter",
+    image: "images/photos/counter-staff.jpg",
+    width: 850,
+    height: 657,
+    alt: "Three members of the Pace Jewelers staff standing behind the counter, with keepsake boxes and rings on the shelves",
+    caption: "The staff at the counter"
+  },
+  {
+    year: "1960s",
+    title: "A ring on the counter",
+    image: "images/photos/showing-rings.jpg",
+    width: 850,
+    height: 657,
+    alt: "A jeweler showing rings to two customers at the Pace Jewelers counter",
+    caption: "Showing a ring"
+  },
+  {
     year: "1966",
     title: "The counter",
     image: "images/photos/shop-1966.webp",
