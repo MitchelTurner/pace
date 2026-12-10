@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Pace Jewelers</title>
+<meta name="description" content="How Pace Jewelers in Greenville, SC handles a phone call, an email, or an appointment request. The shop does not sell online.">
+<link rel="canonical" href="https://www.pacejewelers.com/privacy-policy/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pace Jewelers">
+<meta property="og:title" content="Privacy Policy | Pace Jewelers">
+<meta property="og:description" content="How Pace Jewelers in Greenville, SC handles a phone call, an email, or an appointment request. The shop does not sell online.">
+<meta property="og:url" content="https://www.pacejewelers.com/privacy-policy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>Family owned &amp; operated since 1948</span>
+    <span><a href="tel:+18642323436">(864) 232-3436</a> · Mon–Fri 10–5:30 · 1250 Pendleton St.</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="brand" aria-label="Pace Jewelers home">
+      <img class="logo" src="../images/brand/logo.png" width="916" height="180" alt="Pace Jewelers">
+      <span class="est-mark">Est. 1948</span>
+    </a>
+    <nav>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <ul id="site-nav">
+        <li><a href="../#story">Our Story</a></li>
+        <li><a href="../#services">Services</a></li>
+        <li><a href="../our-products/">Jewelry</a></li>
+        <li><a href="../financing/">Financing</a></li>
+        <li><a href="../#team">Meet the Team</a></li>
+        <li><a href="../#reviews">Reviews</a></li>
+        <li><a href="../contact-us/">Contact</a></li>
+        <li><a href="../#visit">Visit</a></li>
+        <li><a href="../#book" class="btn sm">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="finance">
+  <div class="wrap page-copy">
+    <p class="crumbs"><a href="../">Home</a> / Privacy Policy</p>
+    <span class="label">Pace Jewelers</span>
+    <h1>Privacy Policy</h1>
+    <p class="lead">Pace Jewelers is a shop on Pendleton Street. This site is how you find the counter, look at the work, and ask for a time. It is not a store, and it does not take payment.</p>
+    <p>An appointment request opens an email on your own device, addressed to the shop. The name, phone number, and note you type stay in that email. The shop uses them to call you back about the repair or the visit. They are not sold and they are not used for a mailing list.</p>
+    <p>The pages do not ask you to create an account. If you call (864) 232-3436 or write <a href="mailto:pacejewelersinc@gmail.com">pacejewelersinc@gmail.com</a>, that conversation stays with the shop.</p>
+    <p>Questions about a visit or a piece you bought here can go to the same phone number, or to <a href="../contact-us/">the contact page</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+
+  <div class="wrap">
+    <a href="../" class="brand" aria-label="Pace Jewelers home"><img class="logo" src="../images/brand/logo-white.png" width="916" height="180" alt="Pace Jewelers"></a>
+    <span>© <span id="yr"></span> Pace Jewelers, Inc. · 1250 Pendleton St., Greenville, S.C.</span>
+    <nav class="foot-links" aria-label="Shop">
+      <a href="../our-products/">Jewelry</a>
+      <a href="../our-products/bridal/">Bridal</a>
+      <a href="../our-products/fine-jewelry/">Fine jewelry</a>
+      <a href="../our-products/watches-accessories/">Watches</a>
+      <a href="../our-products/baby-and-children/">Children</a>
+      <a href="../our-products/gifts/">Gifts</a>
+      <a href="../repairs/">Repairs</a>
+      <a href="../financing/">Financing</a>
+      <a href="../about-us/">About</a>
+      <a href="../about-us/gallery/">Gallery</a>
+      <a href="../contact-us/">Contact</a>
+      <a href="../sitemap/">Sitemap</a>
+    </nav>
+  </div>
+</footer>
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+const menuBtn = document.querySelector('.menu-toggle');
+const siteNav = document.getElementById('site-nav');
+if(menuBtn && siteNav){
+  menuBtn.addEventListener('click', () => {
+    const open = siteNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    siteNav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+}
+</script>
+</body>
+</html>
