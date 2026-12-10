@@ -951,9 +951,9 @@ stack.querySelectorAll('.photo').forEach(fig => {
     if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openLightbox(fig); }
   });
 });
-/* The WY palette (snazzymaps.com/style/8097): white land, light grey
-   roads, sage water, no points of interest and no transit. A Google embed
-   cannot take a style, so the same colors are painted onto an open map.
+/* Land, water, and roads use the same cool paper, line, and blue as the
+   rest of the page. Points of interest and transit stay off. A Google embed
+   cannot take a style, so the colors are painted onto an open map.
    The worker file is hosted here because the site's content security policy
    blocks the blob worker the default build would create. */
 (function(){
@@ -980,22 +980,24 @@ stack.querySelectorAll('.photo').forEach(fig => {
       const id = layer.id;
       const paint = (prop, value) => { if(layer.paint && prop in layer.paint) map.setPaintProperty(id, prop, value); };
       if(id.startsWith('railway')){ map.setLayoutProperty(id, 'visibility', 'none'); return; }
-      if(layer.type === 'background') paint('background-color', '#ffffff');
-      if(id === 'water') paint('fill-color', '#c8d7d4');
-      if(id === 'waterway') paint('line-color', '#c8d7d4');
-      if(id === 'park' || id === 'landuse_residential') paint('fill-color', '#f7f7f7');
-      if(id === 'landcover_wood'){ paint('fill-color', '#eef1ee'); paint('fill-opacity', 0.4); }
-      if(id === 'building'){ paint('fill-color', '#f4f4f4'); paint('fill-outline-color', '#e2e2e2'); }
+      if(layer.type === 'background') paint('background-color', '#f5f7fb');
+      if(id === 'water') paint('fill-color', '#c5d4ea');
+      if(id === 'waterway') paint('line-color', '#b7c9e4');
+      if(id === 'park') paint('fill-color', '#e4eef9');
+      if(id === 'landuse_residential') paint('fill-color', '#eef3fa');
+      if(id === 'landcover_wood'){ paint('fill-color', '#e4eef9'); paint('fill-opacity', 0.7); }
+      if(id === 'building'){ paint('fill-color', '#ffffff'); paint('fill-outline-color', '#d5e0ee'); }
+      if(layer.type === 'line' && id.startsWith('boundary')) paint('line-color', '#c5d0e0');
       if(layer.type === 'line' && (id.startsWith('highway') || id.startsWith('tunnel') || id.startsWith('road'))){
-        paint('line-color', id.includes('casing') ? '#d6d6d6' : '#eeeeee');
+        paint('line-color', id.includes('casing') ? '#d5e0ee' : '#ffffff');
       }
-      if(layer.type === 'symbol' && id.startsWith('highway-name')){
-        paint('text-color', '#7b7b7b');
-        paint('text-halo-color', '#ffffff');
+      if(layer.type === 'symbol' && (id.startsWith('highway-name') || id.startsWith('label_') || id === 'airport')){
+        paint('text-color', '#5a6a80');
+        paint('text-halo-color', '#f5f7fb');
       }
       if(layer.type === 'symbol' && id.startsWith('water')){
-        paint('text-color', '#070707');
-        paint('text-halo-color', '#ffffff');
+        paint('text-color', '#3d5680');
+        paint('text-halo-color', '#d7e3f2');
       }
     });
     const pin = document.createElement('div');
