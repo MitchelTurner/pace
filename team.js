@@ -10,29 +10,35 @@ window.PACE_TEAM = [
     name: "Steve Pace",
     role: "President",
     initials: "SP",
-    image: "images/team/steve-pace.jpg",
-    alt: "Steve Pace at the bench in the shop"
+    image: "images/team/steve-pace-headshot.jpg",
+    alt: "Headshot of Steve Pace"
   },
   {
     name: "Rita Scott",
     role: "Bookkeeper",
-    initials: "RS"
+    initials: "RS",
+    image: "images/team/rita-scott.jpg",
+    alt: "Headshot of Rita Scott"
   },
   {
     name: "Joshua Scott",
     role: "Watchmaker",
     initials: "JS",
-    image: "images/team/joshua-scott.jpg",
-    alt: "Joshua Scott seated at the bench in the shop"
+    image: "images/team/joshua-scott-headshot.jpg",
+    alt: "Headshot of Joshua Scott"
   },
   {
     name: "Lauren Durham",
     role: "In the shop",
-    initials: "LD"
+    initials: "LD",
+    image: "images/team/lauren-durham.jpg",
+    alt: "Headshot of Lauren Durham"
   },
   {
     name: "Mene Hinn",
     role: "Manager",
-    initials: "MH"
+    initials: "MH",
+    image: "images/team/mene-hinn.jpg",
+    alt: "Headshot of Mene Hinn"
   }
 ];
