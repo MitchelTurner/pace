@@ -732,7 +732,7 @@ function photoFigure(item){
   }
   return fig;
 }
-const timelineItems = window.PACE_TIMELINE || [];
+const timelineItems = (window.PACE_TIMELINE || []).filter(item => item.image);
 const timelineRoot = document.getElementById('timeline');
 const total = timelineItems.length;
 let timelineIndex = 0;

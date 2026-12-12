@@ -1,5 +1,6 @@
 /* Pace Jewelers story timeline.
 
+   The slider shows only entries that have an image.
    To add a photograph:
    1. Upload the picture into images/photos
       (on GitHub: Add file, then Upload files).
@@ -40,7 +41,8 @@ window.PACE_TIMELINE = [
     width: 749,
     height: 596,
     alt: "Three members of the Pace Jewelers staff standing behind the counter, with keepsake boxes and rings on the shelves",
-    caption: "The staff at the counter"
+    caption: "The staff at the counter",
+    text: "Edgar W. Pace opened the shop in 1948 at 1265 Pendleton Street in West Greenville, a place for neighbors to have a watch fixed. He had come home from the Navy and graduated from Greenville’s Bulova School of Watchmaking, a branch for GIs returning from the war. In the mid-1950s his wife, Polly, joined him in the shop. This is the staff at the counter in the 1960s, the people customers already knew by name."
   },
   {
     year: "1960s",
@@ -49,7 +51,8 @@ window.PACE_TIMELINE = [
     width: 763,
     height: 603,
     alt: "A jeweler showing rings to two customers at the Pace Jewelers counter",
-    caption: "Showing a ring"
+    caption: "Showing a ring",
+    text: "As the shop grew, Edgar added popularly priced watches — Bulova, Hamilton, and Elgin — and then diamond engagement rings and other diamond and colored-stone jewelry. Polly’s idea was to add china, crystal, and silver, and the store began a bridal registry. Much of the day was spent like this photograph: a ring on the counter, and time to look at it together."
   },
   {
     year: "1966",
@@ -59,7 +62,8 @@ window.PACE_TIMELINE = [
     width: 2000,
     height: 1461,
     alt: "Black and white photograph from 1966 of Pace Jewelers staff showing a customer a piece of jewelry at the counter",
-    caption: "Staff with a customer"
+    caption: "Staff with a customer",
+    text: "In 1960 the shop moved across Pendleton Street, about a block, to 1250, where it still stands. Six years later this photograph was made at that counter, staff with a customer over the case. The conversation, the fitting, and the cases of jewelry were already the ordinary work of the store."
   },
   {
     year: "1972",
@@ -78,7 +82,8 @@ window.PACE_TIMELINE = [
     width: 960,
     height: 1280,
     alt: "Two jewelers at the workbench in the shop, one seated and one standing",
-    caption: "The bench in the shop"
+    caption: "The bench in the shop",
+    text: "Steve, Edgar and Polly’s son, entered the business in 1972 and learned jewelry and watch repair from his father and the other watchmakers and jewelers in the shop. In 1976 his wife, Teresa, began as bookkeeper, store decorator, and sales associate, and she stayed until she retired in 2018. The bench is still where repairs are done, in the shop, by hand."
   },
   {
     year: "2012",
@@ -98,7 +103,7 @@ window.PACE_TIMELINE = [
   {
     year: "Today",
     title: "Fourth generation, same counter",
-    text: "Joshua Scott, Rita’s son and Edgar’s grandson, is learning watches from his grandfather. Same counter in the Village of West Greenville. Open Monday through Friday, 10:00 to 5:30.",
+    text: "The Pace family at the counter. The Greenville shop stayed open when the Pickens store closed in 2012, after jeweler Riley Garrick retired from 42 years on Main Street. When Teresa retired in 2018, their daughter, Rita Scott, took over her duties. In 2026 Greenville artist Griffin Cordell painted a 70-foot mural on the side of the shop and called it a love letter to the Village. Joshua Scott, Rita’s son and Edgar’s grandson, is learning watches from his grandfather. Same counter in the Village of West Greenville, open Monday through Friday, 10:00 to 5:30.",
     image: "images/photos/family-counter-scan.jpg",
     width: 2730,
     height: 1536,

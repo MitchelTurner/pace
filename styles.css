@@ -97,22 +97,20 @@
   .story-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
   .story-bg[hidden]{display:none}
   .story-bg img{width:100%;height:100%;object-fit:cover;display:block}
+  .story-bg::after{content:"";position:absolute;inset:0;background:rgba(3,16,31,.38)}
   .story .wrap,.story .tl-slider{position:relative;z-index:1}
   .story h2{color:#fff}
   .story .label{color:#9ec0ef}
   .story-intro{max-width:760px;margin:0 auto 8px;text-align:center}
   .story-intro p{color:rgba(255,255,255,.78);font-size:1.12rem;margin-top:22px;text-align:center !important}
-  .story.has-photo .story-intro{position:relative}
-  .story.has-photo .story-intro::before{content:"";position:absolute;z-index:-1;left:-6%;right:-6%;top:-18px;bottom:-16px;background:rgba(3,16,31,.84);border-radius:46%;filter:blur(18px);pointer-events:none}
-  .story.has-photo h2,.story.has-photo .label,.story.has-photo .story-intro p{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.95), 0 0 16px rgba(0,0,0,.75)}
+  .story.has-photo h2,.story.has-photo .label,.story.has-photo .story-intro p{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.9), 0 8px 22px rgba(0,0,0,.55)}
   .dropcap::first-letter{all:unset}
   .tl-slider{position:relative;left:50%;width:100vw;margin:28px 0 0 -50vw;background:transparent;color:#fff;outline:none}
   .tl-slider:focus-visible{outline:3px solid #9ec0ef;outline-offset:-6px}
-  .tl-viewport{position:relative;min-height:680px}
+  .tl-viewport{position:relative;min-height:820px}
   .tl-slide{position:absolute;inset:0;display:grid;place-items:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .55s ease,visibility .55s}
   .tl-slide.is-active{opacity:1;visibility:visible;z-index:1;pointer-events:auto}
-  .tl-slide.has-photo .tl-copy::before{content:"";position:absolute;left:50%;top:50%;width:148%;height:118%;transform:translate(-50%,-50%);background:radial-gradient(ellipse at center, rgba(3,16,31,.88) 0%, rgba(3,16,31,.84) 62%, rgba(3,16,31,.5) 78%, rgba(3,16,31,0) 92%);pointer-events:none;z-index:-1}
-  .tl-slide.has-photo .tl-kicker,.tl-slide.has-photo .tl-text,.tl-slide.has-photo .tl-count,.tl-slide.has-photo .tl-open,.tl-slide.has-photo .tl-side,.tl-slide.has-photo .tl-year{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.95), 0 0 14px rgba(0,0,0,.8)}
+  .tl-slide.has-photo .tl-kicker,.tl-slide.has-photo .tl-text,.tl-slide.has-photo .tl-count,.tl-slide.has-photo .tl-open,.tl-slide.has-photo .tl-side,.tl-slide.has-photo .tl-year{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.9), 0 8px 20px rgba(0,0,0,.55)}
   .tl-slide.has-photo .tl-side i,.tl-slide.has-photo .tl-count span.slash,.tl-slide.has-photo .tl-open::after{background:#fff}
   .story.has-photo .tl-nav{background:rgba(3,16,31,.5);border-color:#fff;color:#fff}
   .tl-copy{opacity:1}
@@ -134,7 +132,7 @@
   .tl-side:hover,.tl-side:focus-visible{color:#fff}
   .tl-side:hover i,.tl-side:focus-visible i{background:#fff}
   .tl-side:focus-visible{outline:2px solid #fff;outline-offset:4px}
-  .tl-text{max-width:34em;margin:18px 0 0;color:rgba(255,255,255,.84);font-size:.98rem;line-height:1.6}
+  .tl-text{max-width:40em;margin:18px 0 0;color:#fff;font-size:1.02rem;line-height:1.65}
   .tl-open{margin-top:22px;display:inline-flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;padding:0;color:#fff;font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
   .tl-open::after{content:"";width:26px;height:1px;background:#fff}
   .tl-open:hover{color:#fff}
@@ -357,7 +355,7 @@
     .review-card{position:static}
     .hero-photos{margin-top:28px;aspect-ratio:5/5.15}
     .booking aside{position:static}
-    .tl-viewport{min-height:600px}
+    .tl-viewport{min-height:900px}
     .tl-copy{width:min(1080px,calc(100% - 108px))}
     .services-grid,.gallery{grid-template-columns:1fr 1fr}
     .gallery.photos{grid-template-columns:1fr 1fr}
@@ -365,7 +363,7 @@
   @media (max-width:600px){
     section{padding:80px 0}
     .story{padding-bottom:0}
-    .tl-viewport{min-height:560px}
+    .tl-viewport{min-height:980px}
     .tl-copy{width:min(1080px,calc(100% - 16px));padding:28px 54px}
     .tl-year{font-size:clamp(3.1rem,16vw,4.6rem)}
     .tl-year.word{font-size:clamp(2.3rem,11vw,3.2rem)}
