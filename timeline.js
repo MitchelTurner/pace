@@ -1,6 +1,5 @@
-/* Pace Jewelers story.
+/* Pace Jewelers story timeline.
 
-   Entries with an image also play in the header slideshow.
    To add a photograph:
    1. Upload the picture into images/photos
       (on GitHub: Add file, then Upload files).
