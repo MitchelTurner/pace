@@ -78,11 +78,6 @@ window.PACE_TIMELINE = [
   {
     year: "Bench",
     title: "At the bench",
-    image: "images/photos/family-bench.webp",
-    width: 960,
-    height: 1280,
-    alt: "Two jewelers at the workbench in the shop, one seated and one standing",
-    caption: "The bench in the shop",
     text: "Steve, Edgar and Polly’s son, entered the business in 1972 and learned jewelry and watch repair from his father and the other watchmakers and jewelers in the shop. In 1976 his wife, Teresa, began as bookkeeper, store decorator, and sales associate, and she stayed until she retired in 2018. The bench is still where repairs are done, in the shop, by hand."
   },
   {
